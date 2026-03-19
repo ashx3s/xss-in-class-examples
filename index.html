@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+  <title>XSS Injections</title>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <header>
+    <h1>XSS Examples</h1>
+    <!-- <p>This fiddle explores the logic of one of the simple xss attacks in OWASP JuiceShop</p> -->
+  </header>
+  <section>
+    <h2>Foundational Example</h2>
+    <article>
+      <h3>Output Unsafe: <span id="basic-output-unsafe"></span></h3>
+      <div>
+        <label for="basic-input-unsafe">Input:</label>
+        <input id="basic-input-unsafe" name="basic-input-unsafe" />
+        <button id="basic-button-unsafe">Post Input</button>
+      </div>
+    </article>
+    <article>
+      <h3>Output Safe: <span id="basic-output-safe"></span></h3>
+      <div>
+        <label for="basic-input-safe">Input:</label>
+        <input id="basic-input-safe" name="basic-input-safe" />
+        <button id="basic-button-safe">Post Input</button>
+      </div>
+    </article>
+  </section>
+  <section>
+    <h2>href tags</h2>
+    <p><strong>Non-sanitized: </strong><a href="http://google.ca">Click me, hack me</a></p>
+    <p><strong>Sanitized</strong><a href="http://google.ca" id="sanitized-href">Click me, protected</a></p>
+  </section>
+  </main>
+</body>
+
+</html>
